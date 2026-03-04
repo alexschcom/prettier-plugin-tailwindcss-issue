@@ -1,0 +1,7 @@
+{
+	"arrowParens": "avoid",
+	"plugins": ["prettier-plugin-tailwindcss"],
+	"tabWidth": 4,
+	"tailwindStylesheet": "./src/styles/global.css",
+	"useTabs": true
+}
